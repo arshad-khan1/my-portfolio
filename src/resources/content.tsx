@@ -1,13 +1,24 @@
-import React from "react";
-import type { About, Blog, Gallery, Home, Newsletter, Person, Social, Work, ContactPageConfig } from "@/types";
+import type {
+  About,
+  Blog,
+  ContactPageConfig,
+  Gallery,
+  Home,
+  Newsletter,
+  Person,
+  Social,
+  Work,
+} from "@/types";
 import { Line, Row, Text } from "@once-ui-system/core";
+import React from "react";
 
 const person: Person = {
   firstName: "Arshad",
   lastName: "Khan",
   name: "Arshad Khan",
-  role: "Software Engineer & AI Solution Architect",
-  avatar: "https://res.cloudinary.com/dvjqrh2gh/image/upload/v1779266992/MyPortfolio/Me/MyProfileImage_nhwefs.png",
+  role: "AI Product Engineer",
+  avatar:
+    "https://res.cloudinary.com/dvjqrh2gh/image/upload/v1779266992/MyPortfolio/Me/MyProfileImage_nhwefs.png",
   email: "003arshad@gmail.com",
   location: "Asia/Kolkata",
   languages: ["English", "Hindi"],
@@ -64,9 +75,9 @@ const home: Home = {
   path: "/",
   image: "/images/og/home.jpg",
   label: "Home",
-  title: `${person.name} — Software Engineer & AI Solution Architect`,
+  title: `${person.name} — AI Product Engineer`,
   description:
-    "Solving real-world business problems using AI, creating operational AI workflows, and delivering fast-tracked, real-world implementations for immediate business value.",
+    "I build AI products end to end: LLM agents, AI chatbots and automation that businesses pay for. Built InMart Connect: 4 paying clients in its first week.",
   headline: <>I Build Systems That Scale Businesses</>,
   featured: {
     display: true,

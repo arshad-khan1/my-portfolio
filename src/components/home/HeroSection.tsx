@@ -1,8 +1,8 @@
 "use client";
 
-import { motion, useMotionValue, useSpring, useTransform, useScroll } from "framer-motion";
-import { useState, useEffect, useRef } from "react";
+import { motion, useMotionValue, useScroll, useSpring, useTransform } from "framer-motion";
 import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
 import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 
 const SCRAMBLE_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%";
@@ -241,9 +241,9 @@ export function HeroSection({
             {/* Role with gradient */}
             <motion.div variants={up} style={{ marginBottom: "1rem" }}>
               <div className="hero-role-line">
-                <span className="hero-role-gradient">Software Engineer</span>
-                <span className="hero-role-sep">&nbsp;×&nbsp;</span>
-                <span className="hero-role-gradient2">AI Solution Architect</span>
+                <span className="hero-role-gradient">AI Product</span>
+                <span className="hero-role-sep">&nbsp;</span>
+                <span className="hero-role-gradient2">Engineer</span>
               </div>
             </motion.div>
 
